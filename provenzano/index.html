@@ -95,7 +95,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .fab{position:fixed;right:16px;bottom:16px;z-index:20;display:none}
 @media(max-width:860px){.fab{display:inline-flex;box-shadow:0 10px 24px rgba(232,97,44,.4)}}
 svg{width:22px;height:22px}
-.mapbox{border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--card)}.mapbox iframe{display:block;width:100%;height:380px;border:0}.maphead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:20px}.maphead p{color:var(--ink-2)}@media(max-width:560px){.mapbox iframe{height:300px}}</style>
+.mapbox{border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--card)}.mapbox iframe{display:block;width:100%;height:380px;border:0}.maphead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:20px}.maphead p{color:var(--ink-2)}@media(max-width:560px){.mapbox iframe{height:300px}}.thumb{display:block;width:calc(100% + 48px);margin:-24px -24px 18px;aspect-ratio:2/1;object-fit:cover;background:#e3edf7;border-radius:18px 18px 0 0}.svc{overflow:hidden}.brand{height:42px;width:auto;display:block}.hero-card.photo{background-size:cover;background-position:center}.hero-card.photo:after{display:none}@media(max-width:480px){.brand{height:34px}}</style>
 </head>
 <body>
 
@@ -103,7 +103,7 @@ svg{width:22px;height:22px}
 
 <header>
   <div class="wrap nav">
-    <a class="logo" href="#"><i></i><span>Provenzano<small>Termoidraulica · Lesa (NO)</small></span></a>
+    <a class="logo" href="#"><img class="brand" src="https://www.termoidraulicaprovenzano.it/wp-content/themes/tip/assets/img/logo-termo.svg" alt="Termoidraulica Provenzano"></a>
     <nav class="menu">
       <a href="#servizi">Servizi</a>
       <a href="#check-up">Check-up gratuito</a>
@@ -128,7 +128,7 @@ svg{width:22px;height:22px}
         <a class="btn btn-ghost" href="#check-up">Richiedi il check-up gratuito</a>
       </div>
     </div>
-    <div class="hero-card">
+    <div class="hero-card photo" style="background-image:linear-gradient(160deg,rgba(11,79,138,.93),rgba(11,79,138,.78)),url('https://www.termoidraulicaprovenzano.it/wp-content/uploads/2025/03/20250311_153354-1.jpg')">
       <div class="big">47</div>
       <p>anni di esperienza nell'impiantistica termoidraulica</p>
       <div class="facts">
@@ -156,14 +156,14 @@ svg{width:22px;height:22px}
       <p>Un solo referente per tutto l'impianto di casa o dell'azienda, dalla caldaia al quadro elettrico.</p>
     </div>
     <div class="services">
-      <a class="svc hot" href="#"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2c3 4 6 6.5 6 11a6 6 0 0 1-12 0c0-3 1.5-5 3-6.5.5 2 1.5 3 3 3-1-3 0-5.5 0-7.5z"/></svg></div><h3>Riscaldamento</h3><p>Caldaie, pompe di calore, sistemi ibridi, centrali termiche e pavimento radiante.</p></a>
-      <a class="svc" href="#"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3s7 7.5 7 12a7 7 0 0 1-14 0c0-4.5 7-12 7-12z"/></svg></div><h3>Impianti idrici</h3><p>Nuovi impianti, rifacimenti, trattamento acqua, irrigazione e antincendio.</p></a>
-      <a class="svc" href="#"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M4.9 4.9l14.2 14.2M2 12h20M4.9 19.1 19.1 4.9"/></svg></div><h3>Condizionamento</h3><p>Split, canalizzati e sistemi senza unità esterna per il fresco d'estate.</p></a>
-      <a class="svc hot" href="#"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/></svg></div><h3>Manutenzione caldaie</h3><p>Controlli periodici e assistenza 7 giorni su 7 durante l'inverno.</p></a>
-      <a class="svc" href="#"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Impianti elettrici</h3><p>Manutenzioni e nuove realizzazioni, in ambito civile e industriale.</p></a>
-      <a class="svc" href="#"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></svg></div><h3>Risparmio energetico</h3><p>Solare termico, fotovoltaico, valvole termostatiche e contabilizzazione.</p></a>
-      <a class="svc" href="#"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h12a3 3 0 1 0-3-3M3 12h16a3 3 0 1 1-3 3M3 16h8"/></svg></div><h3>VMC</h3><p>Ventilazione meccanica controllata per un'aria sempre sana in casa.</p></a>
-      <a class="svc" href="#"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V10l7-6 7 6v11"/></svg></div><h3>Altri servizi</h3><p>Progettazione termotecnica, impianti gas metano e GPL, lattoneria.</p></a>
+      <a class="svc hot" href="#"><img class="thumb" src="https://www.termoidraulicaprovenzano.it/wp-content/uploads/2020/04/def-2-426x213.jpg" alt="Riscaldamento" loading="lazy"><h3>Riscaldamento</h3><p>Caldaie, pompe di calore, sistemi ibridi, centrali termiche e pavimento radiante.</p></a>
+      <a class="svc" href="#"><img class="thumb" src="https://www.termoidraulicaprovenzano.it/wp-content/uploads/2016/01/impianti-idrici-main-2-426x213.jpg" alt="Impianti idrici" loading="lazy"><h3>Impianti idrici</h3><p>Nuovi impianti, rifacimenti, trattamento acqua, irrigazione e antincendio.</p></a>
+      <a class="svc" href="#"><img class="thumb" src="https://www.termoidraulicaprovenzano.it/wp-content/uploads/2020/04/clima-def-426x213.jpg" alt="Condizionamento" loading="lazy"><h3>Condizionamento</h3><p>Split, canalizzati e sistemi senza unità esterna per il fresco d'estate.</p></a>
+      <a class="svc hot" href="#"><img class="thumb" src="https://www.termoidraulicaprovenzano.it/wp-content/uploads/2020/04/caldaia-426x213.jpg" alt="Manutenzione caldaie" loading="lazy"><h3>Manutenzione caldaie</h3><p>Controlli periodici e assistenza 7 giorni su 7 durante l'inverno.</p></a>
+      <a class="svc" href="#"><img class="thumb" src="https://www.termoidraulicaprovenzano.it/wp-content/uploads/2020/04/STC-impianti-elettrici-industriali-5-min-426x213.jpg" alt="Impianti elettrici" loading="lazy"><h3>Impianti elettrici</h3><p>Manutenzioni e nuove realizzazioni, in ambito civile e industriale.</p></a>
+      <a class="svc" href="#"><img class="thumb" src="https://www.termoidraulicaprovenzano.it/wp-content/uploads/2016/01/risparmio-cover-1280-426x213.jpg" alt="Risparmio energetico" loading="lazy"><h3>Risparmio energetico</h3><p>Solare termico, fotovoltaico, valvole termostatiche e contabilizzazione.</p></a>
+      <a class="svc" href="#"><img class="thumb" src="https://www.termoidraulicaprovenzano.it/wp-content/uploads/2020/04/wmc-3-426x213.jpg" alt="VMC" loading="lazy"><h3>VMC</h3><p>Ventilazione meccanica controllata per un'aria sempre sana in casa.</p></a>
+      <a class="svc" href="#"><img class="thumb" src="https://www.termoidraulicaprovenzano.it/wp-content/uploads/2016/01/altri-servizi-main-426x213.jpg" alt="Altri servizi" loading="lazy"><h3>Altri servizi</h3><p>Progettazione termotecnica, impianti gas metano e GPL, lattoneria.</p></a>
     </div>
   </div>
 </section>
